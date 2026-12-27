@@ -1,4 +1,4 @@
-# PhysIDE Nano · BCI Nanobot Hardware & Optical-Link Design (WIP)
+# Franklin Nano · BCI Nanobot Hardware & Optical-Link Design (WIP)
 
 > **Status: Work in Progress — Simulation & Design Tooling Only**
 > `physical_validation: false` · `physical_test_ready: false`

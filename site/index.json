@@ -1,6 +1,6 @@
 {
   "schema": "physide.hwr.v0.1",
-  "title": "PhysIDE Nano Hardware Repository (WIP)",
+  "title": "Franklin Nano Hardware Repository (WIP)",
   "license": {
     "software": "Apache-2.0",
     "hardware": "CERN-OHL-P-2.0"

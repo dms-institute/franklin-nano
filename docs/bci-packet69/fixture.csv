@@ -1,0 +1,12 @@
+channel,instrument_id,certificate,calibration_date,valid_through,units,range_min,range_max,uncertainty,clock_id,relative_time_bound_us,raw_reference,status
+input_A,,,,,,,,,,,,unverified
+input_B,,,,,,,,,,,,unverified
+receiver_A,,,,,,,,,,,,unverified
+receiver_B,,,,,,,,,,,,unverified
+reference_A,,,,,,,,,,,,unverified
+reference_B,,,,,,,,,,,,unverified
+command_A,,,,,,,,,,,,unverified
+command_B,,,,,,,,,,,,unverified
+output_A,,,,,,,,,,,,unverified
+output_B,,,,,,,,,,,,unverified
+temperature,,,,,,,,,,,,unverified

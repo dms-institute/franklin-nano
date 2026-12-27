@@ -1,0 +1,38 @@
+Franklin / PhysIDE / Franklin BCI
+Copyright 2026 Dynamical Motif Systems Institute (DMSI)
+
+Licensing Split
+---------------
+
+Unless otherwise noted in a file or directory, original works in this
+repository and its release archives are licensed by artifact type:
+
+1. Software — Apache License 2.0 (SPDX: Apache-2.0)
+   Full text: LICENSE
+   Applies to source code, scripts, tests, shaders, firmware, and software
+   build configuration (e.g., .py, .cpp, .h, .c, .js, .mjs, .css, .html,
+   .frag, .sh, .toml).
+
+2. Hardware designs, drawings, and BOMs — CERN Open Hardware Licence Version 2
+   - Permissive (SPDX: CERN-OHL-P-2.0)
+   Full text: LICENSE-HARDWARE
+   Applies to hardware design documents, mechanical/CAD definitions, assembly
+   drawings, floorplans, schematics, SVG layouts, and bills of materials
+   (e.g., designs/, docs/bci-*/ drawings and BOM/budget/fixture CSV templates,
+   and hardware specification files).
+
+3. Documentation accompanying software or hardware follows the license of the
+   artifact it documents (Apache-2.0 for software docs; CERN-OHL-P-2.0 for
+   hardware design docs).
+
+Third-Party Assets
+------------------
+
+Bundled third-party assets retain their own licenses. See the license files
+alongside:
+- src/physical_agent/hardware/static/fonts/ (IBM Plex and Syne)
+- src/physical_agent/hardware/static/claude/ (xterm.js)
+- src/physical_agent/hardware/static/quadcopter-concept/ (model-viewer)
+
+Optional external dependencies (e.g., numpy, scipy, pydantic, PyYAML, mujoco,
+Pillow, moderngl, cadquery, mcp) are governed by their own licenses.

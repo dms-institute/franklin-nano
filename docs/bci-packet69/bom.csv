@@ -1,0 +1,9 @@
+role,scope,model_basis,required_evidence,part_id,revision,supplier,lot,physical_quantity,compatibility_record,status
+sensing,per copy (250/group),2048 optical equivalents/copy (512000 per group),identity and measured voltage contrast on integrated copy,,,,,,,unverified
+stimulation,per copy (250/group),32 modeled channels/copy (8000 per group),identity and independent electrical/optical output on same copy,,,,,,,unverified
+optical_storage_split,per copy or bench splitter,80% direct / 20% storage,measured split ratio; area allocation if on-copy or attenuator cert if bench,,,,,,,unverified
+interface_and_support,per copy (200 nm circle),<= 22583.9 nm^2 remaining (71.9% of circle),"cross-section, support, routing, and insulation clearances",,,,,,,unverified
+dual_view_receiver,fixture (two cameras),"10 us global shutter, 85% view transmission","calibrated gain, read noise, well depth, and inter-camera skew",,,,,,,unverified
+matched_reference_path,fixture (stray-light ref),simultaneous zero-reporter stray/background channel per port and view,measured spectral/spatial isolation and independent noise calibration,,,,,,,unverified
+output_monitor,fixture (independent),archived stimulation response for sites A and B,independent monitor verifying selective stimulation and 25-75 us pair gap,,,,,,,unverified
+temperature_and_clock,fixture (common timebase),"100 ms quiet blocks, <= 0.93% upper limit","calibration certificate, clock skew bound, and thermal sensor uncertainty",,,,,,,unverified

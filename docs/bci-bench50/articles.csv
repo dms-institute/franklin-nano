@@ -1,0 +1,3 @@
+group_slot,group_id,article_id,revision,assembly_record,bom_revision,sensing_part,stimulation_part,interface_inspection,deviations,reviewer,status
+A,,,,,,,,,,,unverified
+B,,,,,,,,,,,unverified

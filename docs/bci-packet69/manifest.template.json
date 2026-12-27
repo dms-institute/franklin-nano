@@ -1,0 +1,83 @@
+{
+  "schema": "bci_review_packet_v2",
+  "revision_anchor_sha256": {
+    "runs/bci_duplex/layout57.json": "fc142324adab54e5a2fcd66c51df078fa87badfcb6862953a4daf6dcc3a3acc9",
+    "runs/bci_duplex/layout57.csv": "9bd46a0dd272a461305558a2e6e9328d44530b1b43e50aa37b7a16ce867ac1b7",
+    "runs/bci_duplex/reference59.json": "4eafe815413880c598933894b81d22120035e384411b5f0896b812848c4d0946",
+    "runs/bci_duplex/timing67.json": "7523f001fc92c97fba91d9e4a8bb9d910a530ea6b545ad4c3bd528350af3095e",
+    "runs/bci_duplex/quiet68.json": "64f9b33b7ffcac08753a6c36e7bfefa3804a4744b3c23bc62e624b4fc719db50",
+    "runs/bci_duplex/coupled72.json": "05ceaa5b603593f2e33505dd3de003c1121b7bcd5cdd8c0b784a48b474e3300c"
+  },
+  "article_revision": "",
+  "groups": [
+    {
+      "group_id": "",
+      "copy_count": 250,
+      "article_ids": []
+    },
+    {
+      "group_id": "",
+      "copy_count": 250,
+      "article_ids": []
+    }
+  ],
+  "copy_budget": {
+    "copy_diameter_m": 2e-07,
+    "reporters_per_copy": 2048,
+    "channels_per_copy": 32,
+    "active_area_m2": 8.831999999999998e-15,
+    "support_area_m2": 0.0,
+    "routing_area_m2": 0.0,
+    "storage_area_m2": 0.0,
+    "insulation_area_m2": 0.0
+  },
+  "optical_split": {
+    "direct_fraction": 0.8,
+    "storage_fraction": 0.2,
+    "storage_mode": ""
+  },
+  "documents": {
+    "assembly_drawing": {
+      "path": "",
+      "sha256": "",
+      "revision": "",
+      "article_ids": [],
+      "functions": []
+    },
+    "bill_of_materials": {
+      "path": "",
+      "sha256": "",
+      "revision": "",
+      "article_ids": [],
+      "functions": []
+    },
+    "article_record": {
+      "path": "",
+      "sha256": "",
+      "revision": "",
+      "article_ids": [],
+      "functions": []
+    },
+    "fixture_calibration": {
+      "path": "",
+      "sha256": "",
+      "revision": "",
+      "article_ids": [],
+      "functions": []
+    },
+    "optical_split_record": {
+      "path": "",
+      "sha256": "",
+      "revision": "",
+      "article_ids": [],
+      "functions": []
+    },
+    "test_plan": {
+      "path": "",
+      "sha256": "",
+      "revision": "",
+      "article_ids": [],
+      "functions": []
+    }
+  }
+}

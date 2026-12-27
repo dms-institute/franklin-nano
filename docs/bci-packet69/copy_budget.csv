@@ -1,0 +1,8 @@
+component,model_floor_nm2,allocated_nm2,fraction_of_200nm_circle,evidence,status
+projected_circle_200nm,31415.93,,1.0000,200 nm diameter ceiling,reference
+active_sensing_and_stim,8832.00,,0.2811,2048 reporters + 32 channels,unverified
+support_structure,0.00,,,drawing and tolerance stack,unverified
+routing_and_contacts,0.00,,,routing width and edge clearance,unverified
+on_copy_optical_storage,0.00,,,required >0 if storage_mode=on_copy_storage,unverified
+insulation_and_barriers,0.00,,,dielectric/optical isolation width,unverified
+remaining_margin_ceiling,22583.93,,0.7189,must stay >= 0,unverified

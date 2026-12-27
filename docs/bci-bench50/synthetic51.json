@@ -1,0 +1,290 @@
+{
+  "clock_id": "synthetic",
+  "article_ids": {
+    "A": "dummy-1",
+    "B": "dummy-2"
+  },
+  "timestamp_bound_us": 1,
+  "monitor_bound_v": 0.01,
+  "records": [
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "quiet",
+      "command": "off",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": null,
+        "B": null
+      },
+      "calls_us": {
+        "A": [],
+        "B": []
+      },
+      "article_v": {
+        "A": 0,
+        "B": 0
+      },
+      "dummy_v": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "quiet",
+      "command": "A",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": null,
+        "B": null
+      },
+      "calls_us": {
+        "A": [],
+        "B": []
+      },
+      "article_v": {
+        "A": 0.75,
+        "B": 0
+      },
+      "dummy_v": {
+        "A": 0.25,
+        "B": 0
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "quiet",
+      "command": "B",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": null,
+        "B": null
+      },
+      "calls_us": {
+        "A": [
+          81000
+        ],
+        "B": []
+      },
+      "article_v": {
+        "A": 0,
+        "B": 0.75
+      },
+      "dummy_v": {
+        "A": 0,
+        "B": 0.25
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "AB",
+      "command": "off",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": 1000,
+        "B": 1050
+      },
+      "calls_us": {
+        "A": [
+          1012
+        ],
+        "B": [
+          1062
+        ]
+      },
+      "article_v": {
+        "A": 0,
+        "B": 0
+      },
+      "dummy_v": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "AB",
+      "command": "A",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": 1000,
+        "B": 1050
+      },
+      "calls_us": {
+        "A": [
+          1012,
+          1400
+        ],
+        "B": [
+          1062
+        ]
+      },
+      "article_v": {
+        "A": 0.75,
+        "B": 0
+      },
+      "dummy_v": {
+        "A": 0.25,
+        "B": 0
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "AB",
+      "command": "B",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": 1000,
+        "B": 1050
+      },
+      "calls_us": {
+        "A": [
+          1012
+        ],
+        "B": [
+          1062
+        ]
+      },
+      "article_v": {
+        "A": 0,
+        "B": 0.75
+      },
+      "dummy_v": {
+        "A": 0,
+        "B": 0.25
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "BA",
+      "command": "off",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": 1050,
+        "B": 1000
+      },
+      "calls_us": {
+        "A": [
+          1062
+        ],
+        "B": [
+          1012
+        ]
+      },
+      "article_v": {
+        "A": 0,
+        "B": 0
+      },
+      "dummy_v": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "BA",
+      "command": "A",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": 1050,
+        "B": 1000
+      },
+      "calls_us": {
+        "A": [
+          1062
+        ],
+        "B": [
+          1012
+        ]
+      },
+      "article_v": {
+        "A": 0.25,
+        "B": 0
+      },
+      "dummy_v": {
+        "A": 0.25,
+        "B": 0
+      }
+    },
+    {
+      "clock_id": "synthetic",
+      "article_ids": {
+        "A": "dummy-1",
+        "B": "dummy-2"
+      },
+      "order": "BA",
+      "command": "B",
+      "clipped": false,
+      "dropped": false,
+      "duration_us": 100000,
+      "references_us": {
+        "A": 1050,
+        "B": 1000
+      },
+      "calls_us": {
+        "A": [
+          1062
+        ],
+        "B": [
+          1012
+        ]
+      },
+      "article_v": {
+        "A": 0,
+        "B": 0.25
+      },
+      "dummy_v": {
+        "A": 0,
+        "B": 0.25
+      }
+    }
+  ]
+}

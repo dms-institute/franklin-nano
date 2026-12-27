@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 510" role="img" aria-labelledby="title description">
+<title id="title">Candidate 39 | Inert bench concept</title>
+<desc id="description">Two optical populations at five micrometres pitch. Each has sensing and stimulation roles. No individual device geometry is established.</desc>
+<rect width="820" height="510" fill="#f4f7fc"/>
+<g font-family="sans-serif" fill="#142e48">
+<text x="34" y="40" font-weight="bold" font-size="23">Candidate 39   /   Integrated bench concept</text>
+<text x="34" y="69" font-size="15" fill="#993e18">MODEL ONLY   •   Optical footprints   •   Fabrication release on hold</text>
+<g stroke="#17676d" stroke-width="2" fill="#d3eeeb">
+<circle cx="285" cy="240" r="109.5"/><circle cx="535" cy="240" r="109.5"/>
+</g>
+<path d="M285 122V97 M535 122V97 M285 103H535 M394.5 240H425.5 M394.5 234V246 M425.5 234V246 M410 240V350 M175.5 240H92V297" stroke="#526780" fill="none"/>
+<g text-anchor="middle" font-size="16">
+<text x="410" y="97">5 µm pitch</text>
+<text x="285" y="215" font-weight="bold">Group A</text><text x="535" y="215" font-weight="bold">Group B</text>
+<text x="285" y="245">Sense + stimulate</text><text x="535" y="245">Sense + stimulate</text>
+<text x="285" y="271">Ø 4.38 µm</text><text x="535" y="271">Ø 4.38 µm</text>
+<text x="410" y="370">0.62 µm nominal gap</text>
+<text x="92" y="317">Model edge</text>
+</g>
+<path d="M34 392H786" stroke="#b5c5d9"/>
+<g font-size="15">
+<text x="34" y="422">Each group requires an independent input reference and an output monitor.</text>
+<text x="34" y="449">Open geometry   /   Membrane interface, support, routing, thickness and tolerances</text>
+<text x="34" y="476">Source   /   Inventory 45   •   50 drawing units per µm   •   Optional PPRC bypassed</text>
+</g></g></svg>

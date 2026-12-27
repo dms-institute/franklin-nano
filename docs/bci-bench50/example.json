@@ -1,0 +1,4 @@
+[
+  {"port":"A","clock_id":"synthetic","reference_us":0,"call_us":24,"reference_bound_us":1,"call_bound_us":1},
+  {"port":"B","clock_id":"synthetic","reference_us":50,"call_us":72,"reference_bound_us":1,"call_bound_us":1}
+]

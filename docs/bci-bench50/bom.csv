@@ -1,0 +1,11 @@
+role,scope,model_basis,required_evidence,part_id,revision,supplier,lot,physical_quantity,compatibility_record,status
+sensing,per group,512000 optical equivalents,identity and measured response on integrated copy,,,,,,,unverified
+stimulation,per group,4000 modeled channels,identity and independent output on same copy,,,,,,,unverified
+interface,per copy,unspecified,membrane cross-section and dimensional tolerances,,,,,,,unverified
+support and routing,per copy,unspecified,attachment and connection drawing with clearances,,,,,,,unverified
+PPRC,optional,bypassed,layout and reset control if included,,,,,,,excluded
+receiver,fixture,digital model,calibrated range and acquisition timing,,,,,,,unverified
+input reference,fixture,synthetic reference,independent input trace and uncertainty,,,,,,,unverified
+output monitor,fixture,archived response,independent monitor for both groups,,,,,,,unverified
+temperature monitor,fixture,thermal model,calibration range and uncertainty,,,,,,,unverified
+clock,fixture,simulated time,common reference and relative skew bounds,,,,,,,unverified

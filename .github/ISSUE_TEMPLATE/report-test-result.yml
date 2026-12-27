@@ -1,0 +1,29 @@
+name: Report a bench or simulation verification result
+description: Attach commissioning measurements, calibration logs, or reproduction results.
+title: "[Test Report] "
+labels: ["test-report"]
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Commit SHA or release archive SHA-256
+      placeholder: e.g., 34fbba7f...
+    validations:
+      required: true
+  - type: dropdown
+    id: test_type
+    attributes:
+      label: Test type
+      options:
+        - Software / simulation reproduction
+        - Inert optical bench calibration (fixture.csv)
+        - Active material / single-unit characterization (bom.csv)
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Observed results, uncertainties, and command output
+      placeholder: Include exact commands, pass/fail counts, and any deviations from modeled tolerances.
+    validations:
+      required: true

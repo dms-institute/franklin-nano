@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: PhysIDE Hardware Repository
+    url: https://physide.org/designs
+    about: Browse published PhysIDE designs and hosting specs.

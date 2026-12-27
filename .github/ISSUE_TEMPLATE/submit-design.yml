@@ -1,0 +1,42 @@
+name: Submit or propose a Nano/BCI design edit
+description: Propose a new design revision, material profile, floorplan, or bench fixture update.
+title: "[Design] "
+labels: ["design-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        All submissions must follow **Apache-2.0** (software) and **CERN-OHL-P-2.0** (hardware designs/drawings/BOMs), and keep `physical_validation: false` unless real measured hardware/lab evidence is attached.
+  - type: input
+    id: design_id
+    attributes:
+      label: Design slug / candidate ID
+      placeholder: e.g., bci-two-site-32ch-v0.2
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary of proposed design or edit
+      placeholder: What changes, what physics/geometry target it hits, and what files or PR it links to.
+    validations:
+      required: true
+  - type: dropdown
+    id: validation_level
+    attributes:
+      label: Current evidence level
+      options:
+        - Simulation / model only (physical_validation = false)
+        - Inert bench / optical fixture calibration (non-biological)
+        - Physical hardware / wet-lab measurement attached
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Licensing & policy confirmation
+      options:
+        - label: I have permission to share these files under Apache-2.0 (code) and CERN-OHL-P-2.0 (hardware designs/BOMs).
+          required: true
+        - label: This submission contains no private credentials, patient data, or restricted export-controlled material.
+          required: true

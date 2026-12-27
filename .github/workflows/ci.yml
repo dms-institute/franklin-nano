@@ -1,0 +1,28 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install '.[test]'
+      - run: python -m pytest -q tests/unit/test_nano_*.py
+      - name: Verify licenses and self-hosted catalog JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for f in ("LICENSE", "LICENSE-HARDWARE", "NOTICE", "site/index.html", "site/index.json"):
+              assert Path(f).is_file(), f"Missing {f}"
+          idx = json.loads(Path("site/index.json").read_text(encoding="utf-8"))
+          assert idx["schema"] == "physide.hwr.v0.1"
+          assert all(d["physical_validation"] is False for d in idx["designs"])
+          print("Catalog and license checks OK:", len(idx["designs"]), "entries")
+          PY

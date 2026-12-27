@@ -1,0 +1,74 @@
+{
+  "schema": "physide.hwr.v0.1",
+  "title": "PhysIDE Nano Hardware Repository (WIP)",
+  "license": {
+    "software": "Apache-2.0",
+    "hardware": "CERN-OHL-P-2.0"
+  },
+  "designs": [
+    {
+      "id": "bci-two-site-32ch-v0-1",
+      "title": "BCI Two-Site Optical Node (32 ch/copy, 200 nm)",
+      "summary": "Locked 2x250-copy, 200 nm diameter bidirectional optical sensing/stimulation node with 80/20 direct-to-PPRC optical split (simulation & bench commissioning templates).",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "preview": {
+        "url": "./previews/copy_floorplan_32ch_storage.svg",
+        "alt": "200 nm BCI nanobot copy floorplan with 32 channels/copy and on-copy optical storage"
+      },
+      "docs": [
+        {
+          "label": "Coupled 32-ch replay (coupled72)",
+          "url": "../docs/bci-coupled72.md"
+        },
+        {
+          "label": "Floorplan & commissioning (floorplan73)",
+          "url": "../docs/bci-bench-commissioning.md"
+        },
+        {
+          "label": "COTS bench rig BOM",
+          "url": "../docs/bci-cots-bench-bom.md"
+        },
+        {
+          "label": "Cooperative optical PPRC (pprc74)",
+          "url": "../docs/bci-pprc74.md"
+        },
+        {
+          "label": "Circulatronics benchmark (circulatronics77)",
+          "url": "../docs/bci-circulatronics77.md"
+        }
+      ],
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    },
+    {
+      "id": "bci-two-site-16ch-baseline",
+      "title": "BCI Two-Site Optical Node (16 ch/copy baseline)",
+      "summary": "Original 16-channel/copy (100 fS) bench-attenuated 80/20 split baseline floorplan for comparison with the 32-channel knee.",
+      "version": "0.1.0-wip",
+      "physical_validation": false,
+      "author": "Dynamical Motif Systems Institute (DMSI)",
+      "preview": {
+        "url": "./previews/copy_floorplan_16ch.svg",
+        "alt": "200 nm BCI nanobot copy floorplan with 16 channels/copy and bench 80/20 split"
+      },
+      "docs": [
+        {
+          "label": "Paired jitter scaling (jitter71)",
+          "url": "../docs/bci-jitter71.md"
+        },
+        {
+          "label": "Bench review packet (packet69)",
+          "url": "../docs/bci-packet69.md"
+        }
+      ],
+      "license": {
+        "software": "Apache-2.0",
+        "hardware": "CERN-OHL-P-2.0"
+      }
+    }
+  ]
+}

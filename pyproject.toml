@@ -16,6 +16,13 @@ readme = "README.md"
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
+bci = [
+  "pydantic>=2.10,<3",
+  "PyYAML>=6.0,<7",
+  "mujoco>=3.10",
+  "Pillow>=10.1",
+  "pytest>=8",
+]
 
 [tool.setuptools.packages.find]
 where = ["modules/nano"]

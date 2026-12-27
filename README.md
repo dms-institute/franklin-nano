@@ -55,9 +55,23 @@ python3 -m venv .venv
 .venv/bin/pytest -q tests/unit/test_nano_*.py
 ```
 
-To run the full BCI reproducibility suite (`test_bci_*.py` and `runs/bci_duplex/*.sha256`),
-download and extract `franklin-bci-research-release.zip` from Releases and follow
-its `README.md`.
+## Updating & re-running the full coupled BCI nanobot simulations
+
+To edit and re-run the coupled Bio + Nano scripts (`coupled72`, `floorplan73`,
+`pprc74`, `circulatronics77`, `packet69`, `bench70`, and `test_bci_*.py`)
+directly inside this repo without bloating git history:
+
+```sh
+.venv/bin/pip install '.[bci]'
+.venv/bin/python scripts/fetch_bci_deps.py
+export PYTHONPATH=modules/nano:modules/bio:src:.
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+.venv/bin/pytest -q tests/unit/test_bci_{packet69,bench70,jitter71,coupled72,floorplan73,pprc74,preflight75,frames76,circulatronics77}.py
+```
+
+`scripts/fetch_bci_deps.py` downloads `franklin-bci-research-release.zip` from
+Releases, verifies its SHA-256 against `REVIEWED.sha256`, and unpacks
+`modules/bio/`, `src/`, and `runs/bci_duplex/` into gitignored local paths.
 
 ## License
 

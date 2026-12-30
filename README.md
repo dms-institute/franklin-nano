@@ -6,6 +6,8 @@ An AI agent with shell access can create a nanoscale layout in JSON, run geometr
 
 The Python package runs independently of Franklin Core. The desktop editor, GDSII tools and atomistic simulations are optional.
 
+New contributors: see [START_HERE.md](START_HERE.md).
+
 ## Check your first layout
 
 From the repository root with Python 3.12 or newer, install the package and generate a preview of the [two-layer example](examples/layouts/array.json).

@@ -1,6 +1,8 @@
 # Franklin Nano
 
-**Franklin Nano is the open-source nanotechnology design and simulation software in [Franklin](https://git.dmsinstitute.org/DMSI/franklin).** Use it to draw nanoscale layouts, check geometric constraints, simulate thin-film processes and compare material predictions with published measurements.
+**Franklin Nano gives engineers and AI agents open-source tools to design and simulate nanotechnology.** It’s part of [Franklin](https://git.dmsinstitute.org/DMSI/franklin).
+
+An AI agent with shell access can create a nanoscale layout in JSON, run geometry checks, read the violations and revise the design. It can also use Python to simulate thin-film processes and compare material predictions with published measurements.
 
 The Python package runs independently of Franklin Core. The desktop editor, GDSII tools and atomistic simulations are optional.
 
@@ -18,6 +20,18 @@ franklin-nano-layout examples/layouts/array.json --min-width 16 --min-spacing 35
 Open `preview.svg` to see the layout. The command prints `[]` when all checks pass. Change the minimum width to 17 nm to see the checker flag the 16 nm crossbar. These limits illustrate the checker and have no fabrication qualification.
 
 <img src="examples/layouts/array.svg" width="440" alt="Three vertical metal stripes crossed by a horizontal bar on a second layer, with a 40 nm scale bar">
+
+## Design with an AI agent
+
+After setup, give your coding agent this task in the repository root.
+
+> Copy `examples/layouts/array.json` to `candidate.json`. Run the command below before and after editing. Fix the width violation with the smallest possible change to the crossbar thickness. Keep the crossbar centered, leave the stripes untouched and keep both rule limits fixed. Show me the before and after results and the final SVG.
+
+```sh
+franklin-nano-layout candidate.json --min-width 20 --min-spacing 35 --svg candidate.svg
+```
+
+The first run exits with code 1 and reports a 16 nm crossbar against a 20 nm minimum. A correct edit changes the bar’s `height` from 16 to 20 and its `y` from 42 to 40, keeping its center at 50 nm. The second run exits with code 0 and prints `[]`. Review the preview and the JSON changes together. Passing these geometry checks alone doesn’t establish manufacturability.
 
 ## Choose a workflow
 

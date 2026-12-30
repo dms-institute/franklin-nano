@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "franklin-nano"
 version = "0.2.0.dev0"
-description = "Franklin’s nanotechnology design and simulation tools for layouts, materials and fabrication processes"
+description = "Franklin’s nanotechnology design and simulation tools for engineers and AI agents"
 requires-python = ">=3.12"
 dependencies = ["numpy>=1.26", "scipy>=1.11"]
 license = {file = "LICENSE"}

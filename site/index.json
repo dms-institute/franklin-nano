@@ -1,11 +1,33 @@
 {
   "schema": "physide.hwr.v0.1",
-  "title": "Franklin Nano Hardware Repository (WIP)",
+  "title": "Franklin Nano · Design examples",
   "license": {
     "software": "Apache-2.0",
     "hardware": "CERN-OHL-P-2.0"
   },
   "designs": [
+    {
+      "id": "planar-array-v1",
+      "title": "Two-layer layout",
+      "summary": "Edit a nanometre-scale array, check widths and spacing, and exchange rectangular geometry with GDSII tools.",
+      "version": "1.0",
+      "physical_validation": false,
+      "author": "DMSI",
+      "preview": {
+        "url": "./previews/array.svg",
+        "alt": "Three stripes and a crossbar on two layers"
+      },
+      "docs": [
+        {
+          "label": "Layout JSON",
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/examples/layouts/array.json"
+        },
+        {
+          "label": "Editor guide",
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/planar-layout.md"
+        }
+      ]
+    },
     {
       "id": "bci-two-site-32ch-v0-1",
       "title": "BCI Two-Site Optical Node (32 ch/copy, 200 nm)",
@@ -20,23 +42,23 @@
       "docs": [
         {
           "label": "Coupled 32-ch replay (coupled72)",
-          "url": "../docs/bci-coupled72.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-coupled72.md"
         },
         {
           "label": "Floorplan & commissioning (floorplan73)",
-          "url": "../docs/bci-bench-commissioning.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-bench-commissioning.md"
         },
         {
           "label": "COTS bench rig BOM",
-          "url": "../docs/bci-cots-bench-bom.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-cots-bench-bom.md"
         },
         {
           "label": "Cooperative optical PPRC (pprc74)",
-          "url": "../docs/bci-pprc74.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-pprc74.md"
         },
         {
           "label": "Circulatronics benchmark (circulatronics77)",
-          "url": "../docs/bci-circulatronics77.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-circulatronics77.md"
         }
       ],
       "license": {
@@ -58,11 +80,11 @@
       "docs": [
         {
           "label": "Paired jitter scaling (jitter71)",
-          "url": "../docs/bci-jitter71.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-jitter71.md"
         },
         {
           "label": "Bench review packet (packet69)",
-          "url": "../docs/bci-packet69.md"
+          "url": "https://github.com/dms-institute/franklin-nano/blob/main/docs/bci-packet69.md"
         }
       ],
       "license": {

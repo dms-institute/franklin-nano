@@ -1,81 +1,57 @@
-# Franklin Nano · BCI Nanobot Hardware & Optical-Link Design (WIP)
+# Franklin Nano
 
-> **Status: Work in Progress — Simulation & Design Tooling Only**
-> `physical_validation: false` · `physical_test_ready: false`
-> Passing software checks do not establish physical hardware performance, safety,
-> or suitability for biological use.
+**Franklin Nano is the open-source nanotechnology design and simulation software in [Franklin](https://git.dmsinstitute.org/DMSI/franklin).** Use it to draw nanoscale layouts, check geometric constraints, simulate thin-film processes and compare material predictions with published measurements.
 
-Part of [PhysIDE](https://physide.org) and the
-[Dynamical Motif Systems Institute (DMSI)](https://dmsinstitute.org).
+The Python package runs independently of Franklin Core. The desktop editor, GDSII tools and atomistic simulations are optional.
 
-## General nanoengineering tools
+## Check your first layout
 
-Start with the [editable planar layout example](docs/planar-layout.md) for SVG previews, geometry checks and tolerance studies. The [materials guide](docs/nano-materials.md) covers optional ASE metal simulations, thin-film process models and literature comparisons.
-
-## What is in this repository
-
-- **Franklin Nano library** (`modules/nano/franklin_nano/`): Optical-link physics,
-  dual-view receiver modeling, 200 nm per-copy physical area floorplan & SVG
-  generator (`copy_floorplan.py`), revision-anchored preflight & acceptance gates
-  (`review_packet.py`, `bench_gate.py`, `bench_ingest.py`), and the published
-  Circulatronics / SWED stimulation benchmark (`circulatronics.py`).
-- **BCI duplex simulation & bench scripts** (`scripts/bci_duplex/`): Coupled
-  neuron + dual-camera optical receiver scaling (`coupled72.py`), 200 nm copy
-  floorplan & lab commissioning auditor (`floorplan73.py`), cooperative two-pool
-  optical PPRC evaluation (`pprc74.py`), preflight/timing checkers
-  (`packet69.py`, `bench70.py`, `preflight75.py`, `frames76.py`), and the
-  Circulatronics gap comparison (`circulatronics77.py`).
-- **Design docs, drawings & bench templates** (`docs/`):
-  - [Coupled 32-channel scaling (`coupled72`)](docs/bci-coupled72.md)
-  - [200 nm copy floorplans & commissioning guide (`floorplan73`)](docs/bci-bench-commissioning.md)
-    ([16-ch SVG](docs/bci-packet69/copy_floorplan_16ch.svg),
-    [32-ch on-copy storage SVG](docs/bci-packet69/copy_floorplan_32ch_storage.svg))
-  - [COTS optical bench rig procurement BOM (budgetary)](docs/bci-cots-bench-bom.md)
-  - [Cooperative optical PPRC evaluation (`pprc74`)](docs/bci-pprc74.md)
-  - [Published Circulatronics / SWED benchmark (`circulatronics77`)](docs/bci-circulatronics77.md)
-  - [Blank revision-anchored bench dossier templates](docs/bci-packet69/plan.md)
-- **Unit tests** (`tests/unit/`): Standalone `franklin_nano` tests and BCI
-  verification tests.
-
-## Release archives (GitHub Releases)
-
-Large binary simulation archives are distributed via **GitHub Releases** (not
-committed to git history) alongside `REVIEWED.sha256`:
-
-1. `franklin-two-port-preview.zip` (`19.6 KB`) — Standalone stdlib offline
-   two-port timing & camera-metadata checkers (`paired51`, `frames76`).
-2. `franklin-nano-preview.zip` (`219.0 KB`) — Standalone `franklin_nano` Python
-   package (including `circulatronics.py`).
-3. `franklin-bci-research-release.zip` (`59.0 MB`) — Full reproducibility
-   snapshot with Bio/Core dependencies and all checksummed `runs/bci_duplex/`
-   archives through `circulatronics77`.
-
-## Quick start (standalone `franklin_nano`)
+From the repository root with Python 3.12 or newer, install the package and generate a preview of the [two-layer example](examples/layouts/array.json).
 
 ```sh
 python3 -m venv .venv
-.venv/bin/pip install '.[test]'
-.venv/bin/python -c 'from franklin_nano import capabilities; print(capabilities())'
-.venv/bin/pytest -q tests/unit/test_nano_*.py
+. .venv/bin/activate
+python -m pip install -e .
+franklin-nano-layout examples/layouts/array.json --min-width 16 --min-spacing 35 --svg preview.svg
 ```
 
-## Updating & re-running the full coupled BCI nanobot simulations
+Open `preview.svg` to see the layout. The command prints `[]` when all checks pass. Change the minimum width to 17 nm to see the checker flag the 16 nm crossbar. These limits illustrate the checker and have no fabrication qualification.
 
-To edit and re-run the coupled Bio + Nano scripts (`coupled72`, `floorplan73`,
-`pprc74`, `circulatronics77`, `packet69`, `bench70`, and `test_bci_*.py`)
-directly inside this repo without bloating git history:
+<img src="examples/layouts/array.svg" width="440" alt="Three vertical metal stripes crossed by a horizontal bar on a second layer, with a 40 nm scale bar">
+
+## Choose a workflow
+
+| Task | Start here |
+| --- | --- |
+| Move, resize and snap rectangles in the desktop editor | [Editor guide](docs/planar-layout.md#desktop-editor) |
+| Build an array from reusable components | [Component library](docs/planar-layout.md#reusable-components) |
+| Exchange flat rectangular layouts with other CAD tools | [GDSII import and export](docs/planar-layout.md#gdsii-exchange) |
+| Test how placement variation affects geometry checks | [Tolerance study](docs/planar-layout.md#repeatable-displacement-study) |
+| Model masked deposition and selective etching | [Thin-film process model](docs/nano-materials.md#thin-film-process-model) |
+| Run crystal and molecular dynamics calculations with ASE | [Atomistic modelling](docs/nano-materials.md#atomistic-modelling-and-dynamics) |
+| Compare predictions with published copper measurements | [Experimental comparison](docs/nano-materials.md#experimental-comparison) |
+
+To open the example in the desktop editor and enable GDSII exchange, run
 
 ```sh
-.venv/bin/pip install '.[bci]'
-.venv/bin/python scripts/fetch_bci_deps.py
-export PYTHONPATH=modules/nano:modules/bio:src:.
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-.venv/bin/pytest -q tests/unit/test_bci_{packet69,bench70,jitter71,coupled72,floorplan73,pprc74,preflight75,frames76,circulatronics77}.py
+python -m pip install -e '.[editor,gds]'
+franklin-nano-editor examples/layouts/array.json
 ```
 
-`scripts/fetch_bci_deps.py` downloads `franklin-bci-research-release.zip` from
-Releases, verifies its SHA-256 against `REVIEWED.sha256`, and unpacks
-`modules/bio/`, `src/`, and `runs/bci_duplex/` into gitignored local paths.
+## Research examples
+
+The [BCI optical-link study](docs/bci-research.md) is one application of Franklin Nano. Its simulation archives and setup instructions are separate from the general design tools. The proposed hardware has no physical validation.
+
+## Contributing
+
+[Report a bug, request a feature or propose a design](https://github.com/dms-institute/franklin-nano/issues/new/choose). Include the layout or model, its units and a reproducible example when possible.
+
+```sh
+python -m pip install -e '.[test,editor,gds,atomistic]'
+python -m pytest -q tests/unit/test_nano_*.py
+```
+
+Franklin Nano is developed by the [Dynamical Motif Systems Institute](https://dmsinstitute.org) as part of the Franklin and [PhysIDE](https://physide.org) ecosystem.
 
 ## License
 

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "franklin-nano"
 version = "0.2.0.dev0"
-description = "Franklin Nano optical-link, floorplan, commissioning, and BCI simulation tools (WIP)"
+description = "Franklin’s nanotechnology design and simulation tools for layouts, materials and fabrication processes"
 requires-python = ">=3.12"
 dependencies = ["numpy>=1.26", "scipy>=1.11"]
 license = {file = "LICENSE"}
@@ -13,6 +13,12 @@ classifiers = [
   "License :: OSI Approved :: Apache Software License",
 ]
 readme = "README.md"
+keywords = ["nanotechnology", "cad", "gdsii", "materials-science", "nanofabrication"]
+
+[project.urls]
+Repository = "https://github.com/dms-institute/franklin-nano"
+Documentation = "https://github.com/dms-institute/franklin-nano#readme"
+Issues = "https://github.com/dms-institute/franklin-nano/issues"
 
 [project.scripts]
 franklin-nano-layout = "franklin_nano.layout:main"

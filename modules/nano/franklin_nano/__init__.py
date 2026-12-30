@@ -1,31 +1,12 @@
-"""Franklin Nano — an optional Franklin module for nanoscale engineering.
+"""Franklin Nano provides nanotechnology design and simulation tools.
 
-Franklin Core must run normally without this package installed, so nothing
-under ``src/physical_agent`` may import it. The dependency points one way:
-Nano may read Franklin's types, Franklin may not read Nano's. A design in
-Franklin Core references a Nano result by artifact id and never needs to
-understand its internal representation.
+The standalone package includes planar layouts, geometry checks, fabrication
+models and materials benchmarks. Franklin Core can reference Nano artifacts
+without importing this optional module.
 
-What this module is
--------------------
-Not a nanotechnology simulator. It is a system that decides *what* to compute.
-Given a question about a material, it selects the cheapest level of physics
-that can answer it to the tolerance asked, chains levels together when the
-cheap one needs a parameter only an expensive one can supply, and charges the
-plan for fidelity nobody asked for.
-
-The ladder runs from electronic structure (Level 0) to a learned surrogate
-(Level 5). Level index is *depth of physics*, not cost: Level 0 is the most
-expensive and Level 5 the cheapest, which is exactly why the selection problem
-is worth having.
-
-Availability
-------------
-``capabilities()`` reports which levels are actually wired. Levels 0 and 1
-front external quantum-chemistry and molecular-dynamics engines and stay
-unavailable until such an engine is present; they do not fall back to a
-cheaper approximation wearing their name. A plan that needs an unavailable
-level is reported as unsatisfiable rather than silently downgraded.
+Use capabilities() to inspect the simulation backends available locally.
+The planner selects a chain of models for an observable, tolerance and budget.
+Layout editing and process studies also have direct APIs outside the planner.
 """
 
 from __future__ import annotations

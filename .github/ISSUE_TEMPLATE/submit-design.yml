@@ -1,4 +1,4 @@
-name: Submit or propose a Nano/BCI design edit
+name: Propose a nanoscale design
 description: Propose a new design revision, material profile, floorplan, or bench fixture update.
 title: "[Design] "
 labels: ["design-proposal"]
@@ -10,8 +10,8 @@ body:
   - type: input
     id: design_id
     attributes:
-      label: Design slug / candidate ID
-      placeholder: e.g., bci-two-site-32ch-v0.2
+      label: Design name or revision
+      placeholder: e.g., planar-array-v1
     validations:
       required: true
   - type: textarea

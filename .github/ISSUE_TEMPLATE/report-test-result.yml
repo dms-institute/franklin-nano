@@ -16,6 +16,8 @@ body:
       label: Test type
       options:
         - Software / simulation reproduction
+        - Planar layout or GDSII exchange
+        - Materials benchmark or thin-film process study
         - Inert optical bench calibration (fixture.csv)
         - Active material / single-unit characterization (bom.csv)
     validations:

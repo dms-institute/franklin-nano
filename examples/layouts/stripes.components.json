@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "canvas": {"version": 1, "unit": "nm", "width": 200, "height": 100, "layers": [{"name":"metal","rectangles":[]}]},
+  "components": {
+    "stripe@1": {
+      "source": "Franklin Nano planar drawing example",
+      "license": "Apache-2.0",
+      "shapes": [{"layer":"metal","id":"body","x":0,"y":0,"width":20,"height":60}],
+      "instances": []
+    }
+  },
+  "instances": [
+    {"id":"left","ref":"stripe@1","x":20,"y":20,"scale_x":1,"scale_y":1},
+    {"id":"middle","ref":"stripe@1","x":80,"y":20,"scale_x":2,"scale_y":1},
+    {"id":"right","ref":"stripe@1","x":160,"y":20,"scale_x":1,"scale_y":1}
+  ]
+}

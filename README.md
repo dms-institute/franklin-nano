@@ -8,6 +8,10 @@
 Part of [PhysIDE](https://physide.org) and the
 [Dynamical Motif Systems Institute (DMSI)](https://dmsinstitute.org).
 
+## General nanoengineering tools
+
+Start with the [editable planar layout example](docs/planar-layout.md) for SVG previews, geometry checks and tolerance studies. The [materials guide](docs/nano-materials.md) covers optional ASE metal simulations, thin-film process models and literature comparisons.
+
 ## What is in this repository
 
 - **Franklin Nano library** (`modules/nano/franklin_nano/`): Optical-link physics,

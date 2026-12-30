@@ -14,7 +14,16 @@ classifiers = [
 ]
 readme = "README.md"
 
+[project.scripts]
+franklin-nano-layout = "franklin_nano.layout:main"
+franklin-nano-editor = "franklin_nano.editor:main"
+franklin-nano-gds = "franklin_nano.gds:main"
+franklin-nano-expand = "franklin_nano.components:main"
+
 [project.optional-dependencies]
+editor = ["PySide6-Essentials>=6.8,<7"]
+gds = ["gdstk>=1.0,<2"]
+atomistic = ["ase==3.30.0"]
 test = ["pytest>=8"]
 bci = [
   "pydantic>=2.10,<3",

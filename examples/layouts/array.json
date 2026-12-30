@@ -1,0 +1,46 @@
+{
+  "height": 100,
+  "layers": [
+    {
+      "name": "stripes",
+      "rectangles": [
+        {
+          "height": 70,
+          "id": "left",
+          "width": 30,
+          "x": 20,
+          "y": 15
+        },
+        {
+          "height": 70,
+          "id": "centre",
+          "width": 30,
+          "x": 85,
+          "y": 15
+        },
+        {
+          "height": 70,
+          "id": "right",
+          "width": 30,
+          "x": 150,
+          "y": 15
+        }
+      ]
+    },
+    {
+      "name": "crossbar",
+      "rectangles": [
+        {
+          "height": 16,
+          "id": "bar",
+          "width": 180,
+          "x": 10,
+          "y": 42
+        }
+      ]
+    }
+  ],
+  "unit": "nm",
+  "version": 1,
+  "width": 200
+}

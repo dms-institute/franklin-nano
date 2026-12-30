@@ -432,6 +432,7 @@ def default_ladder() -> Ladder:
 
     from ..computational_matter.backend import ComputationalMatterBackend
     from .atomistic.adapter import MolecularDynamicsAdapter
+    from .atomistic.emt_backend import MetalBackend
     from .continuum.transport import ContinuumTransportBackend
     from .electronic.adapter import ElectronicStructureAdapter
     from .molecular.backend import (
@@ -451,6 +452,7 @@ def default_ladder() -> Ladder:
             # Deep rungs behind external engines: unavailable until wired.
             ElectronicStructureAdapter(),
             MolecularDynamicsAdapter(),
+            MetalBackend(),
             NupackAdapter(),
             ViennaRnaAdapter(),
             OxdnaAdapter(),

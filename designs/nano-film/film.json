@@ -1,0 +1,231 @@
+{
+  "synthetic": true,
+  "pitch_nm": 1.0,
+  "rows": [
+    {
+      "shift_nm": -2,
+      "blur_nm": 0.0,
+      "height_nm_file": "height_-2_0.csv",
+      "volume_nm3": 55392.0,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 5760.0,
+            "base": 288.0
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": -2,
+      "blur_nm": 2.0,
+      "height_nm_file": "height_-2_2.csv",
+      "volume_nm3": 55051.182427612395,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 6214.423429850133,
+            "base": 174.39414253746705
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": -2,
+      "blur_nm": 4.0,
+      "height_nm_file": "height_-2_4.csv",
+      "volume_nm3": 54926.7998309938,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 6380.266892008262,
+            "base": 132.93327699793525
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": 0,
+      "blur_nm": 0.0,
+      "height_nm_file": "height_0_0.csv",
+      "volume_nm3": 55392.0,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 5760.0,
+            "base": 288.0
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": 0,
+      "blur_nm": 2.0,
+      "height_nm_file": "height_0_2.csv",
+      "volume_nm3": 55023.63893772154,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 6251.1480830379405,
+            "base": 165.21297924051504
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": 0,
+      "blur_nm": 4.0,
+      "height_nm_file": "height_0_4.csv",
+      "volume_nm3": 54874.54067152282,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 6449.945771302907,
+            "base": 115.51355717427423
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": 2,
+      "blur_nm": 0.0,
+      "height_nm_file": "height_2_0.csv",
+      "volume_nm3": 55392.0,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 5760.0,
+            "base": 288.0
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": 2,
+      "blur_nm": 2.0,
+      "height_nm_file": "height_2_2.csv",
+      "volume_nm3": 55051.182427612395,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 6214.423429850133,
+            "base": 174.39414253746705
+          }
+        }
+      ]
+    },
+    {
+      "shift_nm": 2,
+      "blur_nm": 4.0,
+      "height_nm_file": "height_2_4.csv",
+      "volume_nm3": 54926.7998309938,
+      "history": [
+        {
+          "operation": "deposit",
+          "material": "base",
+          "added_nm3": 40960.0
+        },
+        {
+          "operation": "deposit",
+          "material": "film",
+          "added_nm3": 20480.0
+        },
+        {
+          "operation": "etch",
+          "removed_nm3": {
+            "film": 6380.266892008262,
+            "base": 132.93327699793525
+          }
+        }
+      ]
+    }
+  ]
+}

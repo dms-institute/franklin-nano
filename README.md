@@ -60,7 +60,7 @@ The [BCI optical-link study](docs/bci-research.md) is one application of Frankli
 
 ## Contributing
 
-[Report a bug, request a feature or propose a design](https://github.com/dms-institute/franklin-nano/issues/new/choose). Include the layout or model, its units and a reproducible example when possible.
+Send a fix or a design as a pull request. Propose larger ideas and tasks in [DMSI Open Research](https://github.com/dms-institute/open-research/blob/main/CONTRIBUTING.md#proposing-an-idea-or-task). Include the layout or model, its units and a reproducible example when possible.
 
 ```sh
 python -m pip install -e '.[test,editor,gds,atomistic]'

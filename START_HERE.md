@@ -34,4 +34,4 @@ Keep `physical_validation` set to `false` unless you attach real lab measurement
 
 ## Who to ask
 
-David (DMSI). Open an issue on DMSI Git for questions.
+David (DMSI). Ask in your pull request, or email contact@dmsinstitute.org.
